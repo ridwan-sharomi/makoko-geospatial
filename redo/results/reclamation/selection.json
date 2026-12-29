@@ -1,0 +1,13 @@
+{
+ "T": -0.15,
+ "answer_key_dates_left_out_small_land_pool": [
+  "2023-12-06",
+  "2024-12-05",
+  "2025-11-20"
+ ],
+ "blocks": 36,
+ "drop": 0.2,
+ "min_cells": 25,
+ "n_grid_points_meeting_ceiling": 45,
+ "rule": "highest validation recall of 5-cell full blocks among grid points with a false-detection maximum of at most 0.5%"
+}

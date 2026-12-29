@@ -1,0 +1,274 @@
+date,item,status,clear_share_aoi_r,control_water_median_mndwi,land_pool_cells
+2023-12-01,S2B_T31NEH_20231201T101135_L2A,cloud (less than 50% of AOI-R clear),0.009,0.5542,0
+2023-12-06,S2A_T31NEH_20231206T101216_L2A,usable,0.747,0.5442,392
+2023-12-11,S2B_T31NEH_20231211T101158_L2A,cloud (less than 50% of AOI-R clear),0.328,0.6220,11184
+2023-12-16,S2A_T31NEH_20231216T101226_L2A,usable,1.000,0.1642,36200
+2023-12-21,S2B_T31NEH_20231221T101203_L2A,usable,0.953,0.3617,36200
+2023-12-26,S2A_T31NEH_20231226T101238_L2A,usable,0.517,0.2158,13020
+2023-12-31,S2B_T31NEH_20231231T100815_L2A,usable,0.883,0.1996,16508
+2024-01-10,S2B_T31NEH_20240110T101138_L2A,cloud (less than 50% of AOI-R clear),0.093,0.6362,0
+2024-01-15,S2A_T31NEH_20240115T101223_L2A,cloud (less than 50% of AOI-R clear),0.300,0.3310,0
+2024-01-20,S2B_T31NEH_20240120T101114_L2A,usable,0.976,0.3912,36120
+2024-01-25,S2A_T31NEH_20240125T101224_L2A,usable,0.991,0.0317,36200
+2024-01-30,S2B_T31NEH_20240130T101028_L2A,cloud (less than 50% of AOI-R clear),0.104,0.2565,13328
+2024-02-04,S2A_T31NEH_20240204T101226_L2A,cloud (less than 50% of AOI-R clear),0.355,0.1790,28204
+2024-02-09,S2B_T31NEH_20240209T100930_L2A,cloud (less than 50% of AOI-R clear),0.012,0.2170,8340
+2024-02-14,S2A_T31NEH_20240214T101127_L2A,cloud (less than 50% of AOI-R clear),0.107,0.3731,6332
+2024-02-19,S2B_T31NEH_20240219T101315_L2A,cloud (less than 50% of AOI-R clear),0.333,0.2746,0
+2024-02-29,S2B_T31NEH_20240229T101734_L2A,cloud (less than 50% of AOI-R clear),0.378,0.3486,29696
+2024-03-10,S2B_T31NEH_20240310T100911_L2A,usable,0.698,0.2569,36200
+2024-03-15,S2A_T31NEH_20240315T100832_L2A,usable,0.617,0.3114,24428
+2024-03-20,S2B_T31NEH_20240320T101345_L2A,usable,0.513,0.1951,5092
+2024-03-25,S2A_T31NEH_20240325T100725_L2A,cloud (less than 50% of AOI-R clear),0.060,0.2374,8508
+2024-03-30,S2B_T31NEH_20240330T101621_L2A,usable,0.849,0.2702,13428
+2024-04-04,S2A_T31NEH_20240404T101044_L2A,usable,0.761,0.2269,18744
+2024-04-09,S2B_T31NEH_20240409T100829_L2A,cloud (less than 50% of AOI-R clear),0.000,0.4184,0
+2024-04-24,S2A_T31NEH_20240424T101805_L2A,cloud (less than 50% of AOI-R clear),0.144,0.1175,11796
+2024-04-29,S2B_T31NEH_20240429T101546_L2A,cloud (less than 50% of AOI-R clear),0.358,0.2652,8324
+2024-05-04,S2A_T31NEH_20240504T101537_L2A,usable,1.000,0.4158,36200
+2024-05-09,S2B_T31NEH_20240509T100827_L2A,cloud (less than 50% of AOI-R clear),0.061,0.2440,660
+2024-05-19,S2B_T31NEH_20240519T101545_L2A,cloud (less than 50% of AOI-R clear),0.479,0.1960,7404
+2024-05-24,S2A_T31NEH_20240524T101740_L2A,cloud (less than 50% of AOI-R clear),0.002,0.2444,272
+2024-06-03,S2A_T31NEH_20240603T100812_L2A,usable,0.999,0.2458,26924
+2024-06-28,S2B_T31NEH_20240628T101409_L2A,cloud (less than 50% of AOI-R clear),0.063,0.4459,212
+2024-08-02,S2A_T31NEH_20240802T101248_L2A,cloud (less than 50% of AOI-R clear),0.048,0.4671,1820
+2024-08-17,S2B_T31NEH_20240817T101209_L2A,cloud (less than 50% of AOI-R clear),0.027,0.5450,0
+2024-09-01,S2A_T31NEH_20240901T101454_L2A,usable,0.771,0.3249,22200
+2024-09-11,S2A_T31NEH_20240911T101153_L2A,cloud (less than 50% of AOI-R clear),0.186,0.3319,0
+2024-10-01,S2A_T31NEH_20241001T100907_L2A,cloud (less than 50% of AOI-R clear),0.110,0.6363,3532
+2024-10-26,S2B_T31NEH_20241026T101347_L2A,cloud (less than 50% of AOI-R clear),0.333,0.7868,26936
+2024-10-31,S2A_T31NEH_20241031T100829_L2A,cloud (less than 50% of AOI-R clear),0.181,0.6773,216
+2024-11-05,S2B_T31NEH_20241105T101805_L2A,usable,1.000,0.6725,23172
+2024-11-10,S2A_T31NEH_20241110T101228_L2A,cloud (less than 50% of AOI-R clear),0.000,0.6959,0
+2024-11-15,S2B_T31NEH_20241115T100633_L2A,cloud (less than 50% of AOI-R clear),0.379,0.7320,33484
+2024-11-20,S2A_T31NEH_20241120T101642_L2A,usable,0.910,0.4814,36200
+2024-11-25,S2B_T31NEH_20241125T101800_L2A,usable,0.530,0.6682,3656
+2024-11-30,S2A_T31NEH_20241130T101230_L2A,usable,1.000,0.5874,36200
+2024-12-05,S2B_T31NEH_20241205T101642_L2A,usable,0.623,0.5000,0
+2024-12-10,S2C_T31NEH_20241210T101838_L2A,usable,1.000,0.3401,36200
+2024-12-15,S2B_T31NEH_20241215T101536_L2A,cloud (less than 50% of AOI-R clear),0.282,0.4971,120
+2024-12-20,S2A_T31NEH_20241220T101654_L2A,usable,1.000,0.3783,36200
+2024-12-25,S2B_T31NEH_20241225T100801_L2A,usable,0.999,0.2455,36200
+2024-12-30,S2A_T31NEH_20241230T100753_L2A,usable,0.524,0.3299,35032
+2025-01-04,S2B_T31NEH_20250104T100749_L2A,cloud (less than 50% of AOI-R clear),0.017,0.4903,4620
+2025-01-09,S2A_T31NEH_20250109T101128_L2A,cloud (less than 50% of AOI-R clear),0.256,0.3323,13064
+2025-01-14,S2B_T31NEH_20250114T101353_L2A,cloud (less than 50% of AOI-R clear),0.444,0.3736,32512
+2025-01-19,S2A_T31NEH_20250119T101143_L2A,cloud (less than 50% of AOI-R clear),0.492,0.3219,30740
+2025-01-24,S2B_T31NEH_20250124T101845_L2A,usable,1.000,0.3889,33340
+2025-02-03,S2B_T31NEH_20250203T101338_L2A,cloud (less than 50% of AOI-R clear),0.163,0.5550,16132
+2025-02-13,S2B_T31NEH_20250213T100858_L2A,cloud (less than 50% of AOI-R clear),0.279,0.4016,0
+2025-03-10,S2C_T31NEH_20250310T101341_L2A,cloud (less than 50% of AOI-R clear),0.440,0.3697,8112
+2025-03-15,S2B_T31NEH_20250315T101301_L2A,cloud (less than 50% of AOI-R clear),0.320,0.4058,14492
+2025-04-01,S2A_T31NEH_20250401T101546_L2A,cloud (less than 50% of AOI-R clear),0.207,0.3222,0
+2025-04-04,S2B_T31NEH_20250404T101806_L2A,cloud (less than 50% of AOI-R clear),0.297,0.3812,12860
+2025-04-09,S2C_T31NEH_20250409T101640_L2A,cloud (less than 50% of AOI-R clear),0.000,nan,2672
+2025-04-11,S2A_T31NEH_20250411T101353_L2A,cloud (less than 50% of AOI-R clear),0.070,0.3322,15088
+2025-04-21,S2A_T31NEH_20250421T101904_L2A,usable,0.632,0.3630,16396
+2025-04-24,S2B_T31NEH_20250424T100801_L2A,usable,0.824,0.2770,27840
+2025-05-04,S2B_T31NEH_20250504T100917_L2A,cloud (less than 50% of AOI-R clear),0.010,0.2858,0
+2025-05-09,S2C_T31NEH_20250509T100910_L2A,cloud (less than 50% of AOI-R clear),0.451,0.2139,10964
+2025-05-11,S2A_T31NEH_20250511T101812_L2A,usable,0.971,0.3405,31792
+2025-05-14,S2B_T31NEH_20250514T100837_L2A,cloud (less than 50% of AOI-R clear),0.482,0.2439,3460
+2025-05-19,S2C_T31NEH_20250519T101053_L2A,usable,0.668,0.2104,21016
+2025-05-31,S2A_T31NEH_20250531T101813_L2A,usable,0.627,0.3253,13184
+2025-06-03,S2B_T31NEH_20250603T100858_L2A,cloud (less than 50% of AOI-R clear),0.000,0.3935,32
+2025-06-08,S2C_T31NEH_20250608T100954_L2A,usable,0.993,0.1767,33092
+2025-06-10,S2A_T31NEH_20250610T101445_L2A,usable,0.982,0.5307,21536
+2025-06-20,S2A_T31NEH_20250620T101755_L2A,cloud (less than 50% of AOI-R clear),0.059,0.5801,12060
+2025-07-13,S2B_T31NEH_20250713T101607_L2A,cloud (less than 50% of AOI-R clear),0.460,0.5325,2048
+2025-07-18,S2C_T31NEH_20250718T101659_L2A,usable,0.655,0.5132,10340
+2025-08-17,S2C_T31NEH_20250817T101514_L2A,cloud (less than 50% of AOI-R clear),0.108,0.5093,0
+2025-08-27,S2C_T31NEH_20250827T101655_L2A,cloud (less than 50% of AOI-R clear),0.466,0.3132,1464
+2025-09-01,S2B_T31NEH_20250901T101702_L2A,usable,0.592,0.3753,22708
+2025-09-21,S2B_T31NEH_20250921T101841_L2A,cloud (less than 50% of AOI-R clear),0.015,0.4206,0
+2025-10-21,S2B_T31NEH_20251021T101853_L2A,usable,0.898,0.7975,10452
+2025-10-26,S2C_T31NEH_20251026T101252_L2A,cloud (less than 50% of AOI-R clear),0.008,0.7044,0
+2025-10-28,S2A_T31NEH_20251028T101550_L2A,cloud (less than 50% of AOI-R clear),0.320,0.6651,8828
+2025-11-05,S2C_T31NEH_20251105T101916_L2A,cloud (less than 50% of AOI-R clear),0.243,0.6047,1140
+2025-11-10,S2B_T31NEH_20251110T101628_L2A,usable,1.000,0.7443,24588
+2025-11-17,S2A_T31NEH_20251117T101322_L2A,usable,1.000,0.7361,35512
+2025-11-20,S2B_T31NEH_20251120T101425_L2A,usable,0.611,0.6560,0
+2025-11-25,S2C_T31NEH_20251125T101523_L2A,cloud (less than 50% of AOI-R clear),0.419,0.6861,3360
+2025-11-27,S2A_T31NEH_20251127T101823_L2A,cloud (less than 50% of AOI-R clear),0.114,0.4909,148
+2025-11-30,S2B_T31NEH_20251130T100844_L2A,cloud (less than 50% of AOI-R clear),0.429,0.5922,8924
+2025-12-07,S2A_T31NEH_20251207T101550_L2A,cloud (less than 50% of AOI-R clear),0.285,0.4565,4172
+2025-12-10,S2B_T31NEH_20251210T100841_L2A,cloud (less than 50% of AOI-R clear),0.053,0.4951,1324
+2025-12-20,S2B_T31NEH_20251220T100939_L2A,cloud (less than 50% of AOI-R clear),0.087,0.3959,5120
+2025-12-25,S2C_T31NEH_20251225T101901_L2A,cloud (less than 50% of AOI-R clear),0.346,0.4880,5844
+2025-12-30,S2B_T31NEH_20251230T100950_L2A,usable,0.830,0.5315,29656
+2026-01-04,S2C_T31NEH_20260104T101827_L2A,usable,0.871,0.5527,4904
+2026-01-06,S2A_T31NEH_20260106T101557_L2A,cloud (less than 50% of AOI-R clear),0.348,0.5345,12516
+2026-01-14,S2C_T31NEH_20260114T101808_L2A,cloud (less than 50% of AOI-R clear),0.421,0.1028,5648
+2026-01-19,S2B_T31NEH_20260119T101310_L2A,cloud (less than 50% of AOI-R clear),0.148,0.2752,5072
+2026-01-24,S2C_T31NEH_20260124T101516_L2A,usable,0.977,0.3707,35508
+2026-02-08,S2B_T31NEH_20260208T101500_L2A,cloud (less than 50% of AOI-R clear),0.485,0.4747,5108
+2026-02-13,S2C_T31NEH_20260213T101424_L2A,cloud (less than 50% of AOI-R clear),0.019,0.3321,112
+2026-02-23,S2C_T31NEH_20260223T101905_L2A,cloud (less than 50% of AOI-R clear),0.092,0.1986,4676
+2026-03-05,S2C_T31NEH_20260305T101528_L2A,cloud (less than 50% of AOI-R clear),0.148,0.4525,468
+2026-03-07,S2A_T31NEH_20260307T101617_L2A,cloud (less than 50% of AOI-R clear),0.191,0.3305,572
+2026-03-10,S2B_T31NEH_20260310T100953_L2A,cloud (less than 50% of AOI-R clear),0.000,nan,3872
+2026-03-15,S2C_T31NEH_20260315T101841_L2A,usable,0.812,0.3443,19724
+2026-03-20,S2B_T31NEH_20260320T101049_L2A,usable,0.632,0.3702,13356
+2026-03-27,S2A_T31NEH_20260327T101212_L2A,cloud (less than 50% of AOI-R clear),0.236,0.2041,18024
+2026-04-09,S2B_T31NEH_20260409T101731_L2A,usable,0.611,0.1532,17928
+2026-04-24,S2C_T31NEH_20260424T101607_L2A,cloud (less than 50% of AOI-R clear),0.491,0.2578,8388
+2026-05-09,S2B_T31NEH_20260509T101618_L2A,cloud (less than 50% of AOI-R clear),0.161,0.3379,2736
+2026-05-14,S2C_T31NEH_20260514T101856_L2A,usable,0.535,0.1850,4700
+2026-05-24,S2C_T31NEH_20260524T100750_L2A,cloud (less than 50% of AOI-R clear),0.191,0.4208,1224
+2026-05-29,S2B_T31NEH_20260529T101703_L2A,cloud (less than 50% of AOI-R clear),0.394,0.3000,22628
+2026-06-15,S2A_T31NEH_20260615T101127_L2A,cloud (less than 50% of AOI-R clear),0.110,0.1805,0
+2026-06-23,S2C_T31NEH_20260623T101849_L2A,usable,0.918,0.5916,33548
+2026-07-23,S2C_T31NEH_20260723T100743_L2A,cloud (less than 50% of AOI-R clear),0.000,0.5159,0
+2026-07-25,S2A_T31NEH_20260725T101911_L2A,cloud (less than 50% of AOI-R clear),0.023,0.4330,76
+2026-08-12,S2C_T31NEH_20260812T101827_L2A,cloud (less than 50% of AOI-R clear),0.008,0.3814,0
+2026-09-01,S2C_T31NEH_20260901T101456_L2A,cloud (less than 50% of AOI-R clear),0.154,0.5430,14944
+2026-09-06,S2B_T31NEH_20260906T101705_L2A,cloud (less than 50% of AOI-R clear),0.416,0.6285,14028
+2026-09-16,S2B_T31NEH_20260916T101606_L2A,cloud (less than 50% of AOI-R clear),0.000,0.3226,0
+2026-10-01,S2C_T31NEH_20261001T100744_L2A,usable,0.586,0.6546,19424
+2026-10-13,S2A_T31NEH_20261013T101749_L2A,usable,0.578,0.6596,18336
+2026-10-16,S2B_T31NEH_20261016T101052_L2A,cloud (less than 50% of AOI-R clear),0.000,0.6448,0
+2026-10-23,S2A_T31NEH_20261023T101747_L2A,cloud (less than 50% of AOI-R clear),0.165,0.6529,428
+2026-10-26,S2B_T31NEH_20261026T100956_L2A,cloud (less than 50% of AOI-R clear),0.400,0.6861,3224
+2026-10-31,S2C_T31NEH_20261031T101142_L2A,usable,0.513,0.5341,14244
+2026-11-02,S2A_T31NEH_20261102T100922_L2A,cloud (less than 50% of AOI-R clear),0.322,0.5014,14124
+2026-11-12,S2A_T31NEH_20261112T101541_L2A,usable,0.826,0.6540,29220
+2026-11-15,S2B_T31NEH_20261115T101249_L2A,usable,1.000,0.7431,29000
+2026-11-20,S2C_T31NEH_20261120T101247_L2A,cloud (less than 50% of AOI-R clear),0.388,0.5888,12800
+2024-01-05,S2A_T31NEH_20240105T101125_L2A,"no green and SWIR saved (below 1% clear, or a second item on the same date)",,,
+2024-02-24,S2A_T31NEH_20240224T101005_L2A,"no green and SWIR saved (below 1% clear, or a second item on the same date)",,,
+2024-03-05,S2A_T31NEH_20240305T101854_L2A,"no green and SWIR saved (below 1% clear, or a second item on the same date)",,,
+2024-04-14,S2A_T31NEH_20240414T101838_L2A,"no green and SWIR saved (below 1% clear, or a second item on the same date)",,,
+2024-04-19,S2B_T31NEH_20240419T101836_L2A,"no green and SWIR saved (below 1% clear, or a second item on the same date)",,,
+2024-05-14,S2A_T31NEH_20240514T100814_L2A,"no green and SWIR saved (below 1% clear, or a second item on the same date)",,,
+2024-05-29,S2B_T31NEH_20240529T101209_L2A,"no green and SWIR saved (below 1% clear, or a second item on the same date)",,,
+2024-06-08,S2B_T31NEH_20240608T101013_L2A,"no green and SWIR saved (below 1% clear, or a second item on the same date)",,,
+2024-06-13,S2A_T31NEH_20240613T101411_L2A,"no green and SWIR saved (below 1% clear, or a second item on the same date)",,,
+2024-06-18,S2B_T31NEH_20240618T100640_L2A,"no green and SWIR saved (below 1% clear, or a second item on the same date)",,,
+2024-06-23,S2A_T31NEH_20240623T101011_L2A,"no green and SWIR saved (below 1% clear, or a second item on the same date)",,,
+2024-07-03,S2A_T31NEH_20240703T101220_L2A,"no green and SWIR saved (below 1% clear, or a second item on the same date)",,,
+2024-07-08,S2B_T31NEH_20240708T100912_L2A,"no green and SWIR saved (below 1% clear, or a second item on the same date)",,,
+2024-07-13,S2A_T31NEH_20240713T100940_L2A,"no green and SWIR saved (below 1% clear, or a second item on the same date)",,,
+2024-07-18,S2B_T31NEH_20240718T101716_L2A,"no green and SWIR saved (below 1% clear, or a second item on the same date)",,,
+2024-07-23,S2A_T31NEH_20240723T101649_L2A,"no green and SWIR saved (below 1% clear, or a second item on the same date)",,,
+2024-07-28,S2B_T31NEH_20240728T101009_L2A,"no green and SWIR saved (below 1% clear, or a second item on the same date)",,,
+2024-08-07,S2B_T31NEH_20240807T101423_L2A,"no green and SWIR saved (below 1% clear, or a second item on the same date)",,,
+2024-08-12,S2A_T31NEH_20240812T100805_L2A,"no green and SWIR saved (below 1% clear, or a second item on the same date)",,,
+2024-08-22,S2A_T31NEH_20240822T101159_L2A,"no green and SWIR saved (below 1% clear, or a second item on the same date)",,,
+2024-08-27,S2B_T31NEH_20240827T101837_L2A,"no green and SWIR saved (below 1% clear, or a second item on the same date)",,,
+2024-09-06,S2B_T31NEH_20240906T101621_L2A,"no green and SWIR saved (below 1% clear, or a second item on the same date)",,,
+2024-09-16,S2B_T31NEH_20240916T101221_L2A,"no green and SWIR saved (below 1% clear, or a second item on the same date)",,,
+2024-09-21,S2A_T31NEH_20240921T100754_L2A,"no green and SWIR saved (below 1% clear, or a second item on the same date)",,,
+2024-09-26,S2B_T31NEH_20240926T100752_L2A,"no green and SWIR saved (below 1% clear, or a second item on the same date)",,,
+2024-10-06,S2B_T31NEH_20241006T100844_L2A,"no green and SWIR saved (below 1% clear, or a second item on the same date)",,,
+2024-10-11,S2A_T31NEH_20241011T101015_L2A,"no green and SWIR saved (below 1% clear, or a second item on the same date)",,,
+2024-10-16,S2B_T31NEH_20241016T101838_L2A,"no green and SWIR saved (below 1% clear, or a second item on the same date)",,,
+2024-10-21,S2A_T31NEH_20241021T101046_L2A,"no green and SWIR saved (below 1% clear, or a second item on the same date)",,,
+2024-12-10,S2A_T31NEH_20241210T101058_L2A,"no green and SWIR saved (below 1% clear, or a second item on the same date)",,,
+2025-01-29,S2C_T31NEH_20250129T101231_L2A,"no green and SWIR saved (below 1% clear, or a second item on the same date)",,,
+2025-02-08,S2C_T31NEH_20250208T101738_L2A,"no green and SWIR saved (below 1% clear, or a second item on the same date)",,,
+2025-02-18,S2C_T31NEH_20250218T101101_L2A,"no green and SWIR saved (below 1% clear, or a second item on the same date)",,,
+2025-02-23,S2B_T31NEH_20250223T101025_L2A,"no green and SWIR saved (below 1% clear, or a second item on the same date)",,,
+2025-02-28,S2C_T31NEH_20250228T101726_L2A,"no green and SWIR saved (below 1% clear, or a second item on the same date)",,,
+2025-03-05,S2B_T31NEH_20250305T100857_L2A,"no green and SWIR saved (below 1% clear, or a second item on the same date)",,,
+2025-03-20,S2C_T31NEH_20250320T101229_L2A,"no green and SWIR saved (below 1% clear, or a second item on the same date)",,,
+2025-03-22,S2A_T31NEH_20250322T101908_L2A,"no green and SWIR saved (below 1% clear, or a second item on the same date)",,,
+2025-03-25,S2B_T31NEH_20250325T100947_L2A,"no green and SWIR saved (below 1% clear, or a second item on the same date)",,,
+2025-03-30,S2C_T31NEH_20250330T101528_L2A,"no green and SWIR saved (below 1% clear, or a second item on the same date)",,,
+2025-04-14,S2B_T31NEH_20250414T101222_L2A,"no green and SWIR saved (below 1% clear, or a second item on the same date)",,,
+2025-04-19,S2C_T31NEH_20250419T101719_L2A,"no green and SWIR saved (below 1% clear, or a second item on the same date)",,,
+2025-04-29,S2C_T31NEH_20250429T101818_L2A,"no green and SWIR saved (below 1% clear, or a second item on the same date)",,,
+2025-05-01,S2A_T31NEH_20250501T101354_L2A,"no green and SWIR saved (below 1% clear, or a second item on the same date)",,,
+2025-05-21,S2A_T31NEH_20250521T101330_L2A,"no green and SWIR saved (below 1% clear, or a second item on the same date)",,,
+2025-05-24,S2B_T31NEH_20250524T100639_L2A,"no green and SWIR saved (below 1% clear, or a second item on the same date)",,,
+2025-05-29,S2C_T31NEH_20250529T101041_L2A,"no green and SWIR saved (below 1% clear, or a second item on the same date)",,,
+2025-06-13,S2B_T31NEH_20250613T101525_L2A,"no green and SWIR saved (below 1% clear, or a second item on the same date)",,,
+2025-06-18,S2C_T31NEH_20250618T101101_L2A,"no green and SWIR saved (below 1% clear, or a second item on the same date)",,,
+2025-06-23,S2B_T31NEH_20250623T101019_L2A,"no green and SWIR saved (below 1% clear, or a second item on the same date)",,,
+2025-06-28,S2C_T31NEH_20250628T101654_L2A,"no green and SWIR saved (below 1% clear, or a second item on the same date)",,,
+2025-06-30,S2A_T31NEH_20250630T101552_L2A,"no green and SWIR saved (below 1% clear, or a second item on the same date)",,,
+2025-07-03,S2B_T31NEH_20250703T101238_L2A,"no green and SWIR saved (below 1% clear, or a second item on the same date)",,,
+2025-07-08,S2C_T31NEH_20250708T101638_L2A,"no green and SWIR saved (below 1% clear, or a second item on the same date)",,,
+2025-07-10,S2A_T31NEH_20250710T101554_L2A,"no green and SWIR saved (below 1% clear, or a second item on the same date)",,,
+2025-07-20,S2A_T31NEH_20250720T101750_L2A,"no green and SWIR saved (below 1% clear, or a second item on the same date)",,,
+2025-07-28,S2C_T31NEH_20250728T101615_L2A,"no green and SWIR saved (below 1% clear, or a second item on the same date)",,,
+2025-07-30,S2A_T31NEH_20250730T101553_L2A,"no green and SWIR saved (below 1% clear, or a second item on the same date)",,,
+2025-08-02,S2B_T31NEH_20250802T101231_L2A,"no green and SWIR saved (below 1% clear, or a second item on the same date)",,,
+2025-08-07,S2C_T31NEH_20250807T101046_L2A,"no green and SWIR saved (below 1% clear, or a second item on the same date)",,,
+2025-08-09,S2A_T31NEH_20250809T101647_L2A,"no green and SWIR saved (below 1% clear, or a second item on the same date)",,,
+2025-08-12,S2B_T31NEH_20250812T101704_L2A,"no green and SWIR saved (below 1% clear, or a second item on the same date)",,,
+2025-08-19,S2A_T31NEH_20250819T101828_L2A,"no green and SWIR saved (below 1% clear, or a second item on the same date)",,,
+2025-08-22,S2B_T31NEH_20250822T101208_L2A,"no green and SWIR saved (below 1% clear, or a second item on the same date)",,,
+2025-08-29,S2A_T31NEH_20250829T101549_L2A,"no green and SWIR saved (below 1% clear, or a second item on the same date)",,,
+2025-09-06,S2C_T31NEH_20250906T101634_L2A,"no green and SWIR saved (below 1% clear, or a second item on the same date)",,,
+2025-09-08,S2A_T31NEH_20250908T101548_L2A,"no green and SWIR saved (below 1% clear, or a second item on the same date)",,,
+2025-09-11,S2B_T31NEH_20250911T101747_L2A,"no green and SWIR saved (below 1% clear, or a second item on the same date)",,,
+2025-09-16,S2C_T31NEH_20250916T101907_L2A,"no green and SWIR saved (below 1% clear, or a second item on the same date)",,,
+2025-09-18,S2A_T31NEH_20250918T101748_L2A,"no green and SWIR saved (below 1% clear, or a second item on the same date)",,,
+2025-09-26,S2C_T31NEH_20250926T101301_L2A,"no green and SWIR saved (below 1% clear, or a second item on the same date)",,,
+2025-09-28,S2A_T31NEH_20250928T101551_L2A,"no green and SWIR saved (below 1% clear, or a second item on the same date)",,,
+2025-10-01,S2B_T31NEH_20251001T101709_L2A,"no green and SWIR saved (below 1% clear, or a second item on the same date)",,,
+2025-10-06,S2C_T31NEH_20251006T101538_L2A,"no green and SWIR saved (below 1% clear, or a second item on the same date)",,,
+2025-10-08,S2A_T31NEH_20251008T101909_L2A,"no green and SWIR saved (below 1% clear, or a second item on the same date)",,,
+2025-10-11,S2B_T31NEH_20251011T101128_L2A,"no green and SWIR saved (below 1% clear, or a second item on the same date)",,,
+2025-10-16,S2C_T31NEH_20251016T100706_L2A,"no green and SWIR saved (below 1% clear, or a second item on the same date)",,,
+2025-10-18,S2A_T31NEH_20251018T101550_L2A,"no green and SWIR saved (below 1% clear, or a second item on the same date)",,,
+2025-10-31,S2B_T31NEH_20251031T100816_L2A,"no green and SWIR saved (below 1% clear, or a second item on the same date)",,,
+2025-11-05,S2C_T31NEH_20251105T101818_L2A,"no green and SWIR saved (below 1% clear, or a second item on the same date)",,,
+2025-11-07,S2A_T31NEH_20251107T101551_L2A,"no green and SWIR saved (below 1% clear, or a second item on the same date)",,,
+2025-11-15,S2C_T31NEH_20251115T101615_L2A,"no green and SWIR saved (below 1% clear, or a second item on the same date)",,,
+2025-12-05,S2C_T31NEH_20251205T101900_L2A,"no green and SWIR saved (below 1% clear, or a second item on the same date)",,,
+2025-12-15,S2C_T31NEH_20251215T101853_L2A,"no green and SWIR saved (below 1% clear, or a second item on the same date)",,,
+2025-12-17,S2A_T31NEH_20251217T101551_L2A,"no green and SWIR saved (below 1% clear, or a second item on the same date)",,,
+2025-12-27,S2A_T31NEH_20251227T101555_L2A,"no green and SWIR saved (below 1% clear, or a second item on the same date)",,,
+2026-01-09,S2B_T31NEH_20260109T101629_L2A,"no green and SWIR saved (below 1% clear, or a second item on the same date)",,,
+2026-01-29,S2B_T31NEH_20260129T101236_L2A,"no green and SWIR saved (below 1% clear, or a second item on the same date)",,,
+2026-02-03,S2C_T31NEH_20260203T100945_L2A,"no green and SWIR saved (below 1% clear, or a second item on the same date)",,,
+2026-02-23,S2C_T31NEH_20260223T100653_L2A,"no green and SWIR saved (below 1% clear, or a second item on the same date)",,,
+2026-02-28,S2B_T31NEH_20260228T101016_L2A,"no green and SWIR saved (below 1% clear, or a second item on the same date)",,,
+2026-03-17,S2A_T31NEH_20260317T101556_L2A,"no green and SWIR saved (below 1% clear, or a second item on the same date)",,,
+2026-04-04,S2C_T31NEH_20260404T101701_L2A,"no green and SWIR saved (below 1% clear, or a second item on the same date)",,,
+2026-04-06,S2A_T31NEH_20260406T101555_L2A,"no green and SWIR saved (below 1% clear, or a second item on the same date)",,,
+2026-04-14,S2C_T31NEH_20260414T101432_L2A,"no green and SWIR saved (below 1% clear, or a second item on the same date)",,,
+2026-04-16,S2A_T31NEH_20260416T101113_L2A,"no green and SWIR saved (below 1% clear, or a second item on the same date)",,,
+2026-04-19,S2B_T31NEH_20260419T101618_L2A,"no green and SWIR saved (below 1% clear, or a second item on the same date)",,,
+2026-04-26,S2A_T31NEH_20260426T101552_L2A,"no green and SWIR saved (below 1% clear, or a second item on the same date)",,,
+2026-04-29,S2B_T31NEH_20260429T101604_L2A,"no green and SWIR saved (below 1% clear, or a second item on the same date)",,,
+2026-05-04,S2C_T31NEH_20260504T101347_L2A,"no green and SWIR saved (below 1% clear, or a second item on the same date)",,,
+2026-05-06,S2A_T31NEH_20260506T101120_L2A,"no green and SWIR saved (below 1% clear, or a second item on the same date)",,,
+2026-05-16,S2A_T31NEH_20260516T101550_L2A,"no green and SWIR saved (below 1% clear, or a second item on the same date)",,,
+2026-05-19,S2B_T31NEH_20260519T101249_L2A,"no green and SWIR saved (below 1% clear, or a second item on the same date)",,,
+2026-05-26,S2A_T31NEH_20260526T101121_L2A,"no green and SWIR saved (below 1% clear, or a second item on the same date)",,,
+2026-06-03,S2C_T31NEH_20260603T101609_L2A,"no green and SWIR saved (below 1% clear, or a second item on the same date)",,,
+2026-06-05,S2A_T31NEH_20260605T101551_L2A,"no green and SWIR saved (below 1% clear, or a second item on the same date)",,,
+2026-06-08,S2B_T31NEH_20260608T101225_L2A,"no green and SWIR saved (below 1% clear, or a second item on the same date)",,,
+2026-06-13,S2C_T31NEH_20260613T100720_L2A,"no green and SWIR saved (below 1% clear, or a second item on the same date)",,,
+2026-06-18,S2B_T31NEH_20260618T101457_L2A,"no green and SWIR saved (below 1% clear, or a second item on the same date)",,,
+2026-06-25,S2A_T31NEH_20260625T101552_L2A,"no green and SWIR saved (below 1% clear, or a second item on the same date)",,,
+2026-06-28,S2B_T31NEH_20260628T101304_L2A,"no green and SWIR saved (below 1% clear, or a second item on the same date)",,,
+2026-07-03,S2C_T31NEH_20260703T101826_L2A,"no green and SWIR saved (below 1% clear, or a second item on the same date)",,,
+2026-07-05,S2A_T31NEH_20260705T101130_L2A,"no green and SWIR saved (below 1% clear, or a second item on the same date)",,,
+2026-07-08,S2B_T31NEH_20260708T101613_L2A,"no green and SWIR saved (below 1% clear, or a second item on the same date)",,,
+2026-07-13,S2C_T31NEH_20260713T101206_L2A,"no green and SWIR saved (below 1% clear, or a second item on the same date)",,,
+2026-07-15,S2A_T31NEH_20260715T101552_L2A,"no green and SWIR saved (below 1% clear, or a second item on the same date)",,,
+2026-07-18,S2B_T31NEH_20260718T101730_L2A,"no green and SWIR saved (below 1% clear, or a second item on the same date)",,,
+2026-07-28,S2B_T31NEH_20260728T101231_L2A,"no green and SWIR saved (below 1% clear, or a second item on the same date)",,,
+2026-08-02,S2C_T31NEH_20260802T101525_L2A,"no green and SWIR saved (below 1% clear, or a second item on the same date)",,,
+2026-08-04,S2A_T31NEH_20260804T101651_L2A,"no green and SWIR saved (below 1% clear, or a second item on the same date)",,,
+2026-08-07,S2B_T31NEH_20260807T101607_L2A,"no green and SWIR saved (below 1% clear, or a second item on the same date)",,,
+2026-08-14,S2A_T31NEH_20260814T101358_L2A,"no green and SWIR saved (below 1% clear, or a second item on the same date)",,,
+2026-08-17,S2B_T31NEH_20260817T101314_L2A,"no green and SWIR saved (below 1% clear, or a second item on the same date)",,,
+2026-08-22,S2C_T31NEH_20260822T101655_L2A,"no green and SWIR saved (below 1% clear, or a second item on the same date)",,,
+2026-08-24,S2A_T31NEH_20260824T101550_L2A,"no green and SWIR saved (below 1% clear, or a second item on the same date)",,,
+2026-08-27,S2B_T31NEH_20260827T101339_L2A,"no green and SWIR saved (below 1% clear, or a second item on the same date)",,,
+2026-09-03,S2A_T31NEH_20260903T101028_L2A,"no green and SWIR saved (below 1% clear, or a second item on the same date)",,,
+2026-09-11,S2C_T31NEH_20260911T101648_L2A,"no green and SWIR saved (below 1% clear, or a second item on the same date)",,,
+2026-09-13,S2A_T31NEH_20260913T101549_L2A,"no green and SWIR saved (below 1% clear, or a second item on the same date)",,,
+2026-09-21,S2C_T31NEH_20260921T101709_L2A,"no green and SWIR saved (below 1% clear, or a second item on the same date)",,,
+2026-09-23,S2A_T31NEH_20260923T101548_L2A,"no green and SWIR saved (below 1% clear, or a second item on the same date)",,,
+2026-09-26,S2B_T31NEH_20260926T101042_L2A,"no green and SWIR saved (below 1% clear, or a second item on the same date)",,,
+2026-10-03,S2A_T31NEH_20261003T101552_L2A,"no green and SWIR saved (below 1% clear, or a second item on the same date)",,,
+2026-10-06,S2B_T31NEH_20261006T100904_L2A,"no green and SWIR saved (below 1% clear, or a second item on the same date)",,,
+2026-10-11,S2C_T31NEH_20261011T101301_L2A,"no green and SWIR saved (below 1% clear, or a second item on the same date)",,,
+2026-10-21,S2C_T31NEH_20261021T101814_L2A,"no green and SWIR saved (below 1% clear, or a second item on the same date)",,,
+2026-11-05,S2B_T31NEH_20261105T101854_L2A,"no green and SWIR saved (below 1% clear, or a second item on the same date)",,,
+2026-11-10,S2C_T31NEH_20261110T100716_L2A,"no green and SWIR saved (below 1% clear, or a second item on the same date)",,,

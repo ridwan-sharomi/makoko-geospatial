@@ -1,0 +1,26 @@
+{
+ "baseline_passes": [
+  "2025-09-01",
+  "2025-09-13",
+  "2025-09-25",
+  "2025-10-07",
+  "2025-10-19",
+  "2025-10-31",
+  "2025-11-12",
+  "2025-11-24"
+ ],
+ "control_water_mean_change_db": -0.7777692556952053,
+ "control_water_sd_db": 0.98,
+ "final_passes": [
+  "2026-09-27",
+  "2026-10-09",
+  "2026-10-21",
+  "2026-11-02"
+ ],
+ "footprint_cells_aoi_r": 0,
+ "footprint_changed_share": 0.0,
+ "footprint_mean_change_db": null,
+ "other_baseline_water_cells_aoi_r": 21809,
+ "other_baseline_water_changed_share": 0.02769498830757944,
+ "threshold_db": 2.93
+}

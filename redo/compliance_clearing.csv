@@ -1,0 +1,49 @@
+rule_id,rule_text,status,reason_or_evidence
+R01,Corroborate satellite imagery with ground evidence such as photographs and video.,not met,"No photo or video viewed, dated or geolocated; list of what exists in redo/GROUND_EVIDENCE_R01.md"
+R02,Say which kinds of evidence the research draws on.,met,"Report 'Inputs' and 'Read first': radar, optical, OSM, code; no ground evidence used"
+R03,Cross-check lists of affected people for misrepresentation (for example tenant names given by landlords) and verify them in several stages.,not applicable,No lists of affected people used
+R04,Analyse a dated before-and-after pair of images and state both dates.,met,redo/results/clearing/pairs_periods.csv and clearing_report.html: both date ranges for every pair
+R05,Give the date of an image next to the image.,met,redo/results/clearing/maps/period_*.png: date written under each panel
+R06,"State when image dates are missing, only a range is known, or imagery is old.",met,"Report limits: composites are ~36-day ranges, 36-day gap Aug-Sep 2026, S1A to S1D change, optical dates stated"
+R07,Name who analysed the imagery and who supplied it.,met,"Report names the analyst (Claude, AI assistant, for the user) and suppliers (Copernicus Sentinel-1/2, OpenStreetMap contributors)"
+R08,State that the work was done jointly with a local organisation (SERAC); the sources describe this practice and do not recommend it.,not met,Not done jointly with SERAC or any local organisation; the report says so
+R09,Make sure the people who read accuracy figures have the technical literacy to interpret them.,not met,Reader's technical literacy not assessed; accuracy given in plain terms with its limits
+R10,Have each image labelled by several people.,met,"Two labellers: me and the user (hand check 2026-11-23); agreement in redo/results/clearing/labels/user_check.json (46%, kappa 0.20); labellers are not several independent experts"
+R11,"Score each labeller against peers and experts, and test the data statistically.",not met,No scoring of labellers against peers or experts; agreement with the user will be computed by redo/label_stats.py when the sheet returns
+R12,State whether only expert labels went into the final dataset (as in the first Decode Darfur projects).,met,"Stated: all labels are mine, no volunteers, no expert labels; label_stats.json"
+R13,Relabel a random sample as a sanity check.,not met,No second relabelling of a random subset by me
+R14,"When the threshold favours recall, have human annotators filter out the false positives.",not applicable,"Threshold favours precision (D10), not recall"
+R15,Let volunteers flag unclear or obstructed images.,met,Label U (unclear) exists and was used for 20 of 40 unflagged and 0 of 29 flagged cells
+R16,Design the project for valid data and test the design with users before launch.,not met,"Pre-registered and answer-key tested, but the label task was not user-tested before use"
+R17,Choose the threshold on a validation set and report precision and recall on a held-out test set.,met,"redo/results/clearing/selection.json, grid_summary.csv: threshold on 2021-22, reported on held-out 2023-24"
+R18,Set the threshold according to whether finding everything (recall) or avoiding false alerts (precision) matters more for the goal.,met,"Pre-registration section 5 and DECISIONS D10: precision favoured, why"
+R19,Report what the model misses as well as what it finds.,met,Report accuracy section: missed cells by block size and type
+R20,Identify and filter blank or partly blank image chips by a stated rule (for example Shannon entropy).,met,Stated rule: cells with any scene data-mask 0 in the 3x3 neighbourhood are excluded (not an entropy rule)
+R21,Consider the accuracy of such algorithms carefully before relying on them.,met,"Accuracy tested before use (answer key, held-out years, controls, optical sample)"
+R22,State the limits of the data and the team.,met,Report 'Limits' and CHECKS 'Not checked'
+R23,Use hedged wording for partial or uncertain observations.,met,Hedged wording; 12 reviewer findings applied (DECISIONS wording log)
+R24,Give areas as approximate figures.,met,"Areas rounded to the nearest 0.5 ha, labelled about; cell counts given as counts"
+R25,Run a human rights risk assessment before sharing data.,not met,"Only a short risk note in the report, no formal assessment"
+R26,"Share data at a level matched to the risk: private, vetted partners or open.",not applicable,Nothing shared or published; kept in the repository
+R27,Recognise that a map of results can be misused.,met,Report limits: the map shows where a community was cleared and could be misused
+R28,Withhold names where there are security concerns.,not applicable,No names collected or used
+R29,"Seek the authorities' account, record that an official declined, and quote their written response.",not met,No authority's account sought
+R30,Show where the authorities' own material contradicts their account.,not applicable,No authority material examined
+R31,"Describe the interviews: how many, with whom, and how they were held.",not met,No interviews; stated in GROUND_EVIDENCE_R01.md
+R32,"Cite letters by author, recipient and date.",not applicable,No letters cited
+R33,Publish all results of the project.,met,"All results, including weak ones (label check, edge-of-grid threshold, low small-block recall) are in the report and result files"
+U01,A correct result is written down before building,met,redo/PREREG_CLEARING.md committed before the target measurement
+U07,Inputs are named,met,Report 'Inputs' and DATA_LOCATION.md
+U08,Outputs are named,met,Report lists output files
+U09,The rule for what counts is stated and counted by code,met,Rule in PREREG section 4 and redo/clearing.py; counted by code
+U10,Known results to test against,met,redo/test_clearing.py and calibration with known truth
+U11,Limits are stated,met,Report limits
+U21,Privacy: only public material to the model,met,"Only public material (imagery, OSM, press titles) reached the model; the login was typed by the user into a terminal, not into the chat"
+U22,Privacy: anything identifying a private person stays local,not applicable,No private person identified
+U23,Privacy: witness material is withheld,not applicable,No witness material
+U26,Search test: exact sentence,not applicable,No text-retrieval tool built in this session
+U29,One hand check against the source,met,User filled the 69-cell label sheet; compared in redo/results/clearing/labels/user_check.json
+U30,Secondary record checked against the primary,not met,Press items (secondary) were not checked against primary documents
+U31,Generic user agent; every outbound request logged,met,Generic user agent 'research-script/1.0'; every request in logs/outbound_requests.log; two web searches added by hand
+U34,Commit after each step,met,Commits after each step in the git log
+U36,Fresh-session cross-check,met,Fresh subagent checked the report wording; see DECISIONS wording log

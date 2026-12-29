@@ -1,0 +1,18 @@
+{
+ "commits": {
+  "detector_and_calibration": "2026-11-22T17:29:55+01:00",
+  "frozen_result": "2026-11-22T17:47:42+01:00",
+  "rule_and_expected_result": "2026-11-22T17:26:29+01:00",
+  "target_download": "2026-11-22T17:33:34+01:00"
+ },
+ "earlier_round": {
+  "area_ha": 37.72,
+  "max_ha": 43.99,
+  "min_ha": 32.27,
+  "runs": 9,
+  "source": "results/radar_main.json"
+ },
+ "first_s1d_date": "2026-07-05",
+ "minutes_download_to_result": 14,
+ "minutes_rule_to_result": 21
+}

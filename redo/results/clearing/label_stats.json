@@ -1,0 +1,56 @@
+{
+ "flagged": {
+  "G": 23,
+  "S": 6,
+  "U": 0,
+  "n": 29
+ },
+ "labeller": "Claude (single labeller, blind to flag status, S2 10 m SWIR/green false colour)",
+ "not_flagged": {
+  "G": 10,
+  "S": 10,
+  "U": 20,
+  "n": 40
+ },
+ "population_weighted": {
+  "est_recall": 0.211,
+  "est_true_clearing_found": 1542,
+  "est_true_clearing_missed": 5782,
+  "flagged_cells_aoi": 1945,
+  "note": "small samples, my labels only; S2 at 10 m with haze is a weak reference",
+  "unflagged_built_cells_aoi": 11564
+ },
+ "precision_excluding_unclear": {
+  "G_of_G_plus_S": [
+   23,
+   29
+  ],
+  "share": 0.793,
+  "wilson95": [
+   0.616,
+   0.902
+  ]
+ },
+ "precision_unclear_as_right": {
+  "share": 0.793
+ },
+ "precision_unclear_as_wrong": {
+  "share": 0.793,
+  "wilson95": [
+   0.616,
+   0.902
+  ]
+ },
+ "unflagged_labelled_G_share": {
+  "k_n": [
+   10,
+   20
+  ],
+  "share": 0.5,
+  "wilson95": [
+   0.299,
+   0.701
+  ]
+ },
+ "user_agreement": "user sheet not yet returned"
+}

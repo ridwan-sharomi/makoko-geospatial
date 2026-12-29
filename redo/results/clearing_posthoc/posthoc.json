@@ -1,0 +1,131 @@
+{
+ "block_interior_free_of_mixing": {
+  "3": 0.11,
+  "5": 0.36,
+  "8": 0.56
+ },
+ "built_cells_box": 13509,
+ "control_worst_held_out": {
+  "composites": 19,
+  "composites_over_1pct": 2,
+  "max_share": 0.0162
+ },
+ "distance": {
+  "built_median_m": 411.6,
+  "built_share_gt100": 0.839,
+  "built_share_gt30": 0.9468,
+  "flagged_median_m": 64.4,
+  "flagged_share_gt100": 0.3111,
+  "flagged_share_gt30": 0.7635
+ },
+ "drop_db": {
+  "median": 12.9,
+  "p25": 10.0,
+  "share_under_4db": 0.01
+ },
+ "labels": {
+  "ai": {
+   "fisher_two_sided_p": 0.061,
+   "flagged_G_of_GS": [
+    23,
+    29
+   ],
+   "flagged_unclear": 0,
+   "flagged_wilson95": [
+    0.616,
+    0.902
+   ],
+   "implied_area_ha": 73.2,
+   "implied_area_ha_95": [
+    48.9,
+    97.0
+   ],
+   "implied_recall": 0.21,
+   "implied_recall_95": [
+    0.15,
+    0.32
+   ],
+   "unflagged_G_of_GS": [
+    10,
+    20
+   ],
+   "unflagged_unclear": 20,
+   "unflagged_wilson95": [
+    0.299,
+    0.701
+   ]
+  },
+  "author": {
+   "fisher_two_sided_p": 9.4e-05,
+   "flagged_G_of_GS": [
+    19,
+    27
+   ],
+   "flagged_unclear": 2,
+   "flagged_wilson95": [
+    0.515,
+    0.841
+   ],
+   "implied_area_ha": 37.4,
+   "implied_area_ha_95": [
+    24.9,
+    54.3
+   ],
+   "implied_recall": 0.37,
+   "implied_recall_95": [
+    0.24,
+    0.54
+   ],
+   "unflagged_G_of_GS": [
+    8,
+    39
+   ],
+   "unflagged_unclear": 1,
+   "unflagged_wilson95": [
+    0.108,
+    0.355
+   ]
+  }
+ },
+ "note": "Post hoc: decided and run after the frozen result was known.",
+ "outside_controls_ha": 27.45,
+ "persistence": {
+  "final_cells": 1945,
+  "flagged_in_5_or_more": 1753,
+  "flagged_some_time_not_at_end": 1068,
+  "periods": 9
+ },
+ "placebo": {
+  "composites": 39,
+  "last_after_date": "2025-10-31",
+  "max_box": 357,
+  "max_box_dates": [
+   "2024-09-30",
+   "2024-10-24"
+  ],
+  "max_outside": 1142,
+  "max_share_box": 0.0275,
+  "median_box": 75.0,
+  "ratio_result_to_max": 5.4
+ },
+ "reproduced_frozen_counts": {
+  "box": 1945,
+  "control_boxes": 124,
+  "outside_box_and_controls": 800
+ },
+ "settings_ha": {
+  "grid_max": 19.96,
+  "grid_min": 16.83,
+  "grid_n": 15,
+  "shift": {
+   "+0": 19.45,
+   "+0.5": 20.83,
+   "+1": 23.05,
+   "+2": 27.58,
+   "-0.5": 18.21,
+   "-1": 17.55,
+   "-2": 16.46
+  }
+ },
+ "share_flagged_box": 0.144
+}

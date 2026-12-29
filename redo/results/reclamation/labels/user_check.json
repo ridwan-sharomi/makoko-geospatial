@@ -1,0 +1,56 @@
+{
+ "agree_all": 48,
+ "agree_share": 0.8,
+ "baseline_open_water": {
+  "agree": 30,
+  "me": {
+   "L": 0,
+   "U": 0,
+   "W": 30
+  },
+  "n": 30,
+  "user": {
+   "L": 0,
+   "U": 0,
+   "W": 30
+  }
+ },
+ "cohen_kappa": 0.548,
+ "confusion_me_rows_user_cols": {
+  "L": {
+   "L": 2,
+   "U": 2,
+   "W": 0
+  },
+  "U": {
+   "L": 2,
+   "U": 7,
+   "W": 4
+  },
+  "W": {
+   "L": 3,
+   "U": 1,
+   "W": 39
+  }
+ },
+ "n": 60,
+ "session1_flagged": {
+  "agree": 18,
+  "me": {
+   "L": 4,
+   "U": 13,
+   "W": 13
+  },
+  "n": 30,
+  "user": {
+   "L": 7,
+   "U": 10,
+   "W": 13
+  }
+ },
+ "user_label_counts": {
+  "L": 7,
+  "U": 10,
+  "W": 43
+ }
+}

@@ -1,0 +1,16 @@
+n,short
+1,A correct result is written down before building
+7,Inputs are named
+8,Outputs are named
+9,The rule for what counts is stated and counted by code
+10,Known results to test against
+11,Limits are stated
+21,Privacy: only public material to the model
+22,Privacy: anything identifying a private person stays local
+23,Privacy: witness material is withheld
+26,Search test: exact sentence, keywords, question
+29,One hand check against the source
+30,Secondary record checked against the primary
+31,Generic user agent; every outbound request logged
+34,Commit after each step
+36,Fresh-session cross-check

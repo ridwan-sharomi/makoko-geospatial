@@ -1,0 +1,43 @@
+{
+ "agree_all": 32,
+ "agree_flagged": 20,
+ "agree_not_flagged": 12,
+ "agree_share": 0.464,
+ "cohen_kappa": 0.199,
+ "confusion_me_rows_user_cols": {
+  "G": {
+   "G": 21,
+   "S": 11,
+   "U": 1
+  },
+  "S": {
+   "G": 3,
+   "S": 11,
+   "U": 2
+  },
+  "U": {
+   "G": 3,
+   "S": 17,
+   "U": 0
+  }
+ },
+ "n": 69,
+ "user_flagged": {
+  "G": 19,
+  "S": 8,
+  "U": 2,
+  "n": 29
+ },
+ "user_label_counts": {
+  "G": 27,
+  "S": 39,
+  "U": 3
+ },
+ "user_not_flagged": {
+  "G": 8,
+  "S": 31,
+  "U": 1,
+  "n": 40
+ },
+ "user_precision_G_of_G_plus_S_flagged": 0.704
+}

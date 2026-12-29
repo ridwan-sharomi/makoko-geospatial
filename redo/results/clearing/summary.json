@@ -1,0 +1,81 @@
+{
+ "after_groups": [
+  [
+   "2025-11-12",
+   "2025-11-24",
+   "2025-12-06"
+  ],
+  [
+   "2025-12-18",
+   "2025-12-30",
+   "2026-01-11"
+  ],
+  [
+   "2026-01-23",
+   "2026-02-04",
+   "2026-02-16"
+  ],
+  [
+   "2026-02-28",
+   "2026-03-12",
+   "2026-03-24"
+  ],
+  [
+   "2026-04-05",
+   "2026-04-17",
+   "2026-04-29"
+  ],
+  [
+   "2026-05-11",
+   "2026-05-23",
+   "2026-06-04"
+  ],
+  [
+   "2026-06-16",
+   "2026-06-28",
+   "2026-07-05"
+  ],
+  [
+   "2026-07-17",
+   "2026-07-29",
+   "2026-08-22"
+  ],
+  [
+   "2026-09-27",
+   "2026-10-09",
+   "2026-10-21",
+   "2026-11-02"
+  ]
+ ],
+ "baseline": [
+  "2025-10-07",
+  "2025-10-19",
+  "2025-10-31"
+ ],
+ "built_cells_aoi_before": 13509,
+ "built_cells_window_before": 105675,
+ "final": {
+  "cells_aoi": 1945,
+  "cells_window": 2869,
+  "ha_aoi_approx": 19.5,
+  "ha_window_approx": 28.5
+ },
+ "flagged_in_some_period_but_not_final_aoi": 1068,
+ "parameters": {
+  "drop_db": 3,
+  "half_widths_assumed_m": [
+   10,
+   20,
+   30,
+   100
+  ],
+  "min_cells": 9,
+  "t_built_db": -10.319
+ },
+ "post_hoc_persistence_aoi": {
+  "final_cells_flagged_in_at_least_3_periods": 1874,
+  "final_cells_flagged_in_at_least_5_periods": 1753,
+  "final_cells_flagged_in_at_least_7_periods": 1418,
+  "note": "descriptive only, not pre-registered: of the cells flagged in the final pair, how many were flagged in at least k of the 9 period pairs"
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "baseline_open_water": {
+  "L": 0,
+  "U": 0,
+  "W": 30,
+  "n": 30,
+  "water_share_excluding_unclear": 1.0,
+  "wilson95_water": [
+   0.886,
+   1.0
+  ]
+ },
+ "labeller": "Claude (single labeller, blind to group, S2 SWIR/green false colour, fixed stretch)",
+ "question": "what does the centre of the right (after) chip look like: L land, bare ground, fill or structures; W water; U unclear",
+ "session1_flagged": {
+  "L": 4,
+  "U": 13,
+  "W": 13,
+  "n": 30,
+  "water_share_excluding_unclear": 0.765,
+  "wilson95_water": [
+   0.527,
+   0.904
+  ]
+ },
+ "user_agreement": "user sheet not yet returned"
+}

@@ -1,0 +1,7 @@
+{
+ "drop_db": 3,
+ "min_cells": 9,
+ "rule": "highest validation recall of 5-cell full blocks among grid points with validation false-detection rate <= 1%",
+ "validation_fp_rate": 0.00026,
+ "validation_recall_5_full": 0.4547
+}

@@ -1,0 +1,62 @@
+{
+ "final_cells_aoi_r": 0,
+ "final_cells_window": 340,
+ "final_dates_used": [
+  "2026-10-31",
+  "2026-11-12",
+  "2026-11-15"
+ ],
+ "final_ha_aoi_r_approx": 0.0,
+ "final_ha_window_approx": 3.5,
+ "final_month": "2026-11",
+ "months": [
+  "2025-12",
+  "2026-01",
+  "2026-02",
+  "2026-03",
+  "2026-04",
+  "2026-05",
+  "2026-06",
+  "2026-07",
+  "2026-08",
+  "2026-09",
+  "2026-10",
+  "2026-11"
+ ],
+ "origin_classes_aoi_r": {
+  "mixed_before": 0,
+  "open_water_before": 0
+ },
+ "params": {
+  "T": -0.15,
+  "drop": 0.2,
+  "min_cells": 25
+ },
+ "post_hoc": [],
+ "selection_rule": "highest validation recall of 5-cell full blocks among grid points with a false-detection maximum of at most 0.5%",
+ "session1_flagged_cells_aoi_r": 2244,
+ "session1_flagged_cells_window": 2869,
+ "shift_context": {
+  "max_shift_cells": 60,
+  "n_shifts": 200,
+  "observed_intersection_cells_aoi_r": 0,
+  "shift_max": 0,
+  "shift_median": 0.0,
+  "shift_p2_5": 0.0,
+  "shift_p97_5": 0.0,
+  "shifts_at_least_observed": 200
+ },
+ "time_order_of_intersection_cells": {
+  "radar composite began after the month ended": 0,
+  "radar composite ended before the month began": 0,
+  "ranges overlap or the same period": 0
+ },
+ "usable_after_dates": 13,
+ "usable_baseline_dates": [
+  "2025-09-01",
+  "2025-10-21",
+  "2025-11-10",
+  "2025-11-17",
+  "2025-11-20"
+ ]
+}
